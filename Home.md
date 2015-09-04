@@ -1,14 +1,38 @@
 # Projeto de Xadrez
 
-## Folha de estilo
+## Folhas de estilo
 
-**1 Folha de estilo java**<br>
-**1.1 Organização dos arquivos**<br>
-**1.1.1 No início da classe**<br>
-Comentário com nome da classe e informações da classe.<br>
-**1.1.2 Pacotes e importações**<br>
-Após o comentário, pula-se uma linha e em seguida vem a descrição do pacote a qual a classe pertence, pula-se outra linha e adiciona-se as importações sem pular linhas entre elas.<br>
-**1.1.3 Declaração de classes e interfaces**<br>
+### 1 Folha de estilo java
+**1.1 Organização dos arquivos**
+
+**1.1.1 No início da classe**
+
+Comentário com nome da classe e informações da classe.
+
+**1.1.2 Pacotes e importações**
+
+Após o comentário, pula-se uma linha e em seguida vem a descrição do pacote a qual a classe pertence, pula-se outra linha e adiciona-se as importações sem pular linhas entre elas.
+
+**1.1.3 Ordem de organização das declarações**
+
+A organização das declarações dentro de uma classe qualquer deve ser:
+* Bloco de comentário com informações da classe
+* Pacote
+* Importações
+* Declaração da classe
+* Atributos:
+    * Constantes
+    * Públicos
+    * Package
+    * Protected
+    * Private
+* Métodos:
+  * Publicos
+  * Package
+  * Protected
+  * Private
+
+**1.1.4 Declaração de classes e interfaces**<br>
 O nome das classes deverão vir no formato de camel case com a primeira letra maiúscula, e as interfaces também. Primeiro vem o qualificador de acesso da classe, nome da classe, primeiro as extensões de outras classes e depois pelas interfaces implementadas, seguindo o padrão da linguagem java.
 Exemplo:
 
@@ -251,3 +275,66 @@ Deve ser utilizado para documentar classes métodos, interfaces, atributos. Deve
      * Classe Peao
      */
 
+### 2 Folha de estilo CSS
+
+**2.1 IDs e Classes**
+
+IDs e classes deve conter letras minúsculas e palavras devem ser separadas por um hífen. por exemplo:
+
+    <td class="alt-row"></td>
+
+**2.2 Estilo Bloco**
+
+Cada bloco de estilo devem aderir ao seguinte formato:
+
+    selector { property: value; }
+    selector-2 {
+        property: value;
+        property: value;
+    }
+
+Cada selector deve:
+* ser, por si própria linha
+* ser seguido por um espaço
+* acabar em uma chave de abertura na mesma linha
+* ser fechado com uma cinta em uma nova linha sem recuo
+Cada par propriedade-valor deve:
+* estar em sua própria linha
+* ser recuado com dois espaços
+* conter um espaço após o cólon
+
+**2.3 Cabeça de Documento**
+
+    /*************************************************
+        Rain CSS Coding Standards outlined at http://standards.mediarain.com/html-css
+        Color Reference:
+        red: #FF0000
+        blue: #0000FF
+        gray: #333333
+    *************************************************/
+
+Cada folha de estilos principal deve conter um cabeçalho do documento. A cabeça deve incluir uma referência a este documento padrões de codificação (http://standards.mediarain.com/html-css). Essa referência irá ajudar desenvolvedores quaisquer novas ou fora estar ciente das diretrizes de codificação que deve seguir.
+Opcionalmente, o cabeçalho do documento pode conter uma referência de cor. A referência de cor é um índice de cores utilizada no projeto. Esta referência torna mais fácil identificar valores de cor específicos sem um seletor de cores. Também é útil quando uma cor é atualizado, uma vez que uma localização rápida / substituição pode ser concluída.
+Uma descrição, tabela de conteúdo, ou outros metadados podem ser incluídos nesta cabeça, conforme apropriado.
+
+**2.4 Seções**
+
+Blocos de estilo CSS devem ser agrupados por seção e ordenados de acordo com a marcação no documento HTML. Seções comuns incluem o seguinte:
+
+* Global
+* Tipo
+* Formulários
+* Cabeçalho
+* Navegação
+* Conteúdo
+* Rodapé
+
+Pode ser adicionado seções PAGE- ou específica do layout. Seções devem ser indicadas com comentários que utilizam o seguinte formato:
+
+    /*************************************
+    *
+    * @Section: Global
+    *
+    **************************************/
+
+Duas linhas vazias devem preceder cada seção de comentários. O símbolo "@" é usado para atravessar rapidamente a folha de estilo usando o recurso de um editor de texto "Localizar próxima".
