@@ -49,7 +49,7 @@ Exemplo com condicional <br>
         /* faça alguma coisa */
     }
 
-A seguir serão **exemplos de formas que não devem ser feitas** a declaração de métodos e operações e condições. No if, os argumentos não seguem a endentação, nem a regra de quebrar linha após o operador.<br>
+A seguir serão **exemplos de formas que não devem ser feitas** a utilização da endentação com  operações e condições. No if, os argumentos não seguem a endentação, nem a regra de quebrar linha após o operador.<br>
 
     if ( (condicao1 || condicao2) && (condicao3 
     || condicao4) )
