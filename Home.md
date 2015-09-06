@@ -338,3 +338,94 @@ Pode ser adicionado seções PAGE- ou específica do layout. Seções devem ser 
     **************************************/
 
 Duas linhas vazias devem preceder cada seção de comentários. O símbolo "@" é usado para atravessar rapidamente a folha de estilo usando o recurso de um editor de texto "Localizar próxima".
+
+### 3.0 Folha de estilo Java Script
+
+**3.1 Variáveis**
+
+Adotamos todas as letras em minúsculo, porém as palavras são separadas por um underscore.
+
+    var minha_variavel_numero = 1;
+
+**3.2 Espaços ao redor de Operadores**
+
+Sempre colocar espaços ao redor de operadores (= + / * ), e depos de vígulas:
+
+    var x = y + z;
+    var values = ["Volvo", "Saab", "Fiat"];
+
+**3.3 Endentação do Código**
+
+Sempre usar 4 espaços para endentaçao
+
+    function toCelsius(fahrenheit) {
+        return (5/9) * (fahrenheit-32);
+    }
+
+**3.4 Regras de Declaração**
+
+* Sempre finalizar uma declaração simples com ponto e vírgula.
+
+    var values = ["Volvo", "Saab", "Fiat"];
+    var person = {
+        firstName: "John",
+        lastName: "Doe",
+        age: 50,
+        eyeColor: "blue"
+    };
+
+* Abrir chave no final da primeira linha
+* Dar um espaço antes da abertura de chave
+* Fechar a chave em uma nova linha, sem espaços
+* Não finalizar a declaração composta com ponto e vírgula
+
+    function toCelsius(fahrenheit) {
+        return (5/9) * (fahrenheit-32);
+    }
+    for (i = 0; i < 5; i++) {
+        x += i;
+    }
+    if (time < 20) {
+        greeting = "Good day";
+    } else {
+        greeting = "Good evening";
+    }
+
+**3.5 Objetos**
+
+Regras Gerais para definir objetos:
+* Colocar a abertura de chave na mesma linha do nome do objeto
+* Colocar dois pontos mais um espaço entre cada propriedade e o
+seu respectivo valor
+* Usar aspas ao redor de valores String, e não usar ao redor de
+valores numéricos
+* Não adicionar vírgula depois do valor da última propriedade
+* Sempre terminar a definição de um objeto com ponto e vírgula
+
+    var person = {
+        firstName: "John",
+        lastName: "Doe",
+        age: 50,
+        eyeColor: "blue"
+    };
+
+* Pequenos objetos podem ser escritos de maneira comprimida em apenas uma linha
+
+    var person = {firstName:"John", lastName:"Doe", age:50, eyeColor:"blue"};
+
+**3.6 Tamanho da linha**
+
+Para facilitar a leitura, evite linhas com mais de 80 caracteres.
+Se uma declaração em JavaScript não couber em uma linha, o melhor lugar para quebrar a
+linha será após um operador ou uma vírgula.
+
+    document.getElementById("demo").innerHTML =
+    "Hello Dolly.";
+
+**3.7 Convenção de nomeclaturas**
+
+Sempre use a mesma convenção de nomeclaturas em todo código:
+* Nomes de variáveis e funções escritas em camelCase
+* Variáveis Globais escritas em MAIÚSCULO
+* Constantes escritas em MAIÚSCULO
+
