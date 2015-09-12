@@ -236,7 +236,7 @@ Uma instrução de try-catch deve ter o seguinte formato, podendo ou não ter o 
 
 **1.5 Comentários**
 
-A linguagem java permite três tipos de implementação de comentário, são eles: comentário em linha “ // “, comentário em bloco “ /* ... */ “ e o comentário de documentação “ /** ... */ ”. Os comentários serão utilizados para fornecer uma informação adicional ao código que não está contida nele, assim como serão dispensados comentários não relevantes para a interpretação do método ou classe ou funcionalidade criada.
+A linguagem java permite três tipos de implementação de comentário, são eles: comentário em linha “ // “, comentário em bloco “ /* ... * /“ e o comentário de documentação “ /** ... */ ”. Os comentários serão utilizados para fornecer uma informação adicional ao código que não está contida nele, assim como serão dispensados comentários não relevantes para a interpretação do método ou classe ou funcionalidade criada.
 
 **1.5.1 Utilização dos comentários**
 
@@ -253,10 +253,10 @@ Comentários pequenos inseridos em funções devem estar de acordo com a endenta
 
 **1.5.1.2 Comentários de fim de linha**
 
-Podem ser utilizados para realizar uma rápida explicação sobre alguma linha do código, entretanto não devem ser utilizados consecutivamente em várias linhas. Exceto para os casos em que for comentar várias linhas de código como no exemplo abaixo:
-
+Podem ser utilizados para realizar uma rápida explicação sobre alguma linha do código, entretanto não devem ser utilizados consecutivamente em várias linhas.
     int linhaPosicao = 0; 		//declara a linha de posição de uma peça
 
+Não deve ser usado para comentar linhas de código
     //if (condicao)
     //{
     //     minhaFuncao();	   
